@@ -1,1 +1,0 @@
-Стратегия тестирования : https://docs.google.com/spreadsheets/d/1CM1OmvTRw6UiX-eRE-bOI6NQooXwQJQmwXs6D8eJUMM/edit#gid=396486299
